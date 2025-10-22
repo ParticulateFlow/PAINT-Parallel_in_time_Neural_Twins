@@ -1,0 +1,3 @@
+mode: ${mode}
+seed: ${seed}
+n_steps: ${n_steps}

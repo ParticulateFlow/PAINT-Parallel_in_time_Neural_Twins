@@ -1,0 +1,16 @@
+defaults:
+  - model_summary
+  - rich_progress_bar
+  # - config_lr_scheduler  # we use steps anyways
+  - learning_rate_monitor
+  # - gradnorm_logging
+  # - autoclip
+  - plotting
+  - model_checkpoint
+  - model_checkpoint_intermediates
+  # - ema # TODO: test
+  # - peak_memory
+  - _self_
+
+model_summary:
+  max_depth: -1

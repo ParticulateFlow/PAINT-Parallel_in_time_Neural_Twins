@@ -1,0 +1,8 @@
+
+_target_: src.models.layers.patching.patchify_w_conv.ConvPatchEmbedding
+
+image_size: ${data.dataset.image_size}
+patch_size: ${patch_size}
+target_dim: ${model_dim}
+channels: ${x_dim}
+n_conv_layers: 2

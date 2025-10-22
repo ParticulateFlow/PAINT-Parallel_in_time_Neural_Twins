@@ -1,0 +1,29 @@
+wandb
+logs/
+lightning_logs/
+outputs/
+results/
+notebooks/digtwin/dev.ipynb
+jobs/
+sbatch/
+src/dev.ipynb
+src/dev.py
+
+
+**/.ipynb_checkpoints
+**/.idea
+**/.vscode
+
+*.h5
+*.hdf5
+*.jpg
+*.xdmf
+# ignore __pycache__ folders
+**/__pycache__
+# # ignore __pycache__ folders in subfolders
+__pycache__/*
+
+# ignore .pytest_cache folders
+**/.pytest_cache
+# ignore .DS_Store files
+**/.DS_Store

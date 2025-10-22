@@ -1,0 +1,10 @@
+
+_target_: src.models.layers.patching.patchify_w_3dconv_for_AR.ConvPatchEmbedding
+
+image_size: ${data.dataset.image_size}
+patch_size: ${patch_size}
+target_dim: ${model_dim}
+channels: ${x_dim}
+n_in_conv_layers: 3
+n_out_conv_layers: 3
+conv_channels: 64

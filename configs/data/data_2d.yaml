@@ -1,0 +1,16 @@
+defaults:
+  - default
+  - dataset: single_jet04_128
+  - sampler: default
+  - _self_
+
+_target_: src.data.datamodule_lit.LitDataModule
+
+
+# dataloader
+batch_size: ${batch_size}
+num_workers: 4
+pin_memory: true
+persistent_workers: True
+include_full_data: False
+cache_dataset: True

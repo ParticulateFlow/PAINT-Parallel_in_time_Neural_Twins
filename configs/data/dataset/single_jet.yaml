@@ -1,0 +1,17 @@
+defaults:
+  - default
+  - files: int_ext.yaml
+
+_target_: src.data.datasets.foam_dataset.OpenFoamDataset
+_partial_: True
+
+global_root: ${paths.data_dir}
+local_root: ${paths.local_data_dir}
+dataset_rel_path: h5_LES/singleJet
+box_size: [[0, -0.125], [0.335, 0.125]]
+n_anchors: ${n_anchors}
+num_points_range: [10000, 20000]
+num_points_decode: 15000
+mode: ${mode}
+seed: ${seed}
+n_steps: ${n_steps}

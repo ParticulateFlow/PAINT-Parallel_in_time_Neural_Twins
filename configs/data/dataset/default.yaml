@@ -1,0 +1,11 @@
+
+global_root: ${paths.data_dir}
+local_root: ${paths.local_data_dir}
+
+probe_idcs: ${probes.probe_idcs}
+# probe_mask_box: ${probes.probe_mask_box}
+n_probe_history: ${n_probe_history}
+
+box_size: [[0, -0.125], [0.335, 0.125]]
+mode: ${mode}
+seed: ${seed}

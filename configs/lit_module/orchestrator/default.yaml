@@ -1,0 +1,7 @@
+defaults:
+  - model: default
+  - fm_scheduler: cond_ot
+  - _self_
+
+_target_: src.models.orchestrators.fm_datacoupled.FlowMatching
+n_steps: ${n_steps}

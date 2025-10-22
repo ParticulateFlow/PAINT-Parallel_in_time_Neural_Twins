@@ -1,0 +1,16 @@
+defaults:
+  - default
+  - _self_
+
+_target_: src.models.orchestrators.fm_datacoupled.FlowMatching
+std: 1.
+
+model:
+  patch_embedding:
+    channels: 3
+
+loss_fn: 
+  _target_: src.losses.spatial_weighted_mse.SpatiallyWeightedMSE
+  sigma: 4
+  share_of_total_loss: 0.2
+  kernel_size: 3

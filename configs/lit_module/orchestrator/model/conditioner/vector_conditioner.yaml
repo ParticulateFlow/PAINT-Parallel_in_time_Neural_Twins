@@ -1,0 +1,5 @@
+_target_: src.models.layers.condition_encoders.vec_conditioner.VectorConditioner
+in_dim: 1
+hidden_dim: ${model_dim}
+condition_dim: ${condition_dim}
+init_weights: torch

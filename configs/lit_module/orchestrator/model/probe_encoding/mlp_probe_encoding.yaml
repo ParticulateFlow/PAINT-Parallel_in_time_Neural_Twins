@@ -1,0 +1,5 @@
+_target_: src.models.layers.condition_encoders.mlp_probe_encoding.MlpProbeEncoding
+
+hidden_dim: ${model_dim}
+ndim: ${x_dim}
+field_dim: ${x_dim}

@@ -1,0 +1,15 @@
+# scheduler:
+#   _target_: src.modules.schedulers.LinearWarmupCosineAnnealingLR
+#   _partial_: true
+#   warmup_epochs: 2
+#   max_epochs: ${trainer.max_epochs}
+#   min_lr: 1e-6
+#   last_epoch: -1
+
+_target_: src.training.schedulers.warmup_cos_sched_step.LinearWarmupCosineAnnealingLR
+_partial_: true
+warmup_steps: 1000
+max_steps: ${trainer.max_steps}
+# min_lr: 1e-6
+min_lr: 1e-5
+last_epoch: -1

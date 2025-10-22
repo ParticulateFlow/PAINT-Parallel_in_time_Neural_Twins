@@ -1,0 +1,9 @@
+
+_target_: src.models.architectures.ar_baseline.ar_diffusion.DiffusionModel
+
+# model definition
+# condChannels = 2 * (2 + len(simFields) + len(simParams))
+# dataChannels = 2 + len(simFields) + len(simParams)
+condChannels: 4
+dataChannels: 2
+diffusionSteps: 30

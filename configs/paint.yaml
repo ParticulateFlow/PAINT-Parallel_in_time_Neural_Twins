@@ -1,0 +1,50 @@
+# @package _global_
+
+defaults:
+  - probes: random
+  - data: data_2d
+  - lit_module: default
+  - callbacks: default
+  - logger: wandb
+  - trainer: default
+  - paths: default
+  - extras: default
+  - hydra: default
+  - _self_
+
+
+trainer:
+  max_steps: 100000
+  check_val_every_n_epoch: 10
+  precision: 16-mixed
+  gradient_clip_val: 4
+
+lit_module:
+  scheduler:
+    warmup_steps: 10000
+
+
+tags: ['train']
+mode: _placeholder_ # this is needed just PTL internals
+ckpt_path: null  # continue from checkpoint
+
+data:
+  batch_size: 8
+  dataset:
+    do_cache: true
+
+
+n_steps: 8  # number of steps to predict into the future
+n_probe_history: 16  # number of history to take
+
+model_dim: 192
+latent_dim: ${model_dim}
+condition_dim: ${model_dim}
+patch_size: 4
+
+lr: 0.0001
+
+seed: 42
+task_name: "train"
+
+x_dim: 2

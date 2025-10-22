@@ -1,0 +1,10 @@
+defaults:
+  - model: ar_unet
+  - _self_
+
+_target_: src.models.orchestrators.ar_diff_probe.ARDiffusion
+
+model:
+  condChannels: 7
+
+

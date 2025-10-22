@@ -1,0 +1,2 @@
+_target_: src.data.samplers.single_trajectory.SingleTrajectorySampler
+_partial_: True

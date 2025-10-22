@@ -1,0 +1,7 @@
+
+_target_: src.models.layers.condition_encoders.timestep_conditioner.TimestepConditioner
+
+dim: 1
+timestep_mlp_hidden: ${condition_dim}
+condition_dim: ${condition_dim}
+init_weights: torch

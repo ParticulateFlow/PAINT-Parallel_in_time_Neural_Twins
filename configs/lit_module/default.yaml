@@ -1,0 +1,19 @@
+defaults:
+  - orchestrator: fm_datacoupled
+  - scheduler: linear_warmup_cosine_annealing
+  - _self_
+
+
+_target_: src.training.lit.LitModule
+
+metrics:
+  mae: 
+    _target_: torch.nn.L1Loss
+
+
+optimizer:
+  _target_: torch.optim.AdamW
+  _partial_: True
+  lr: ${lr}
+  weight_decay: 0.05
+

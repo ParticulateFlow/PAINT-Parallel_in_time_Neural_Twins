@@ -1,0 +1,9 @@
+plotting:
+  _target_: src.callbacks.plotting_callback.PlottingCallback
+
+  every_n_steps: 1000000
+  n_samples: 3
+  n_steps: ${n_steps}
+  dataset: ${data.dataset}
+  devices: ${trainer.devices}
+  # highlight_idcs: ${probes.probe_idcs}

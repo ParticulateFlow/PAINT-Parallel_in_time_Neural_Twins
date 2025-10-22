@@ -1,0 +1,6 @@
+
+probe_idcs: 25
+
+probe_mask_box:     # a rectangular box defined by following x & y coordinates will be excluded from random probe picking. if not desired set null
+  - [0.0, 0.0]      # x_min, y_min
+  - [0.4, 0.05]     # x_max, y_max

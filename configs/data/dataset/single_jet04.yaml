@@ -1,0 +1,9 @@
+defaults:
+  - default
+  - files: int
+
+_target_: src.data.datasets.foam_dataset.OpenFoamDataset
+_partial_: True
+
+dataset_rel_path: h5_LES/singleJet.04
+

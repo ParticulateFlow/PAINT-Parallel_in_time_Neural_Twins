@@ -1,0 +1,5 @@
+# define interpolation (int) and extrapolation (ext)
+train:
+  - Re1800.hdf5
+val:
+  - Re1800.hdf5

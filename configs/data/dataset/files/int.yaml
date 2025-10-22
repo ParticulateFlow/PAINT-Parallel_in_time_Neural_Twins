@@ -1,0 +1,32 @@
+# define interpolation (int) and extrapolation (ext)
+train:
+  - Re0300.hdf5
+  - Re0400.hdf5
+  - Re0500.hdf5
+  #
+  - Re0700.hdf5
+  - Re0800.hdf5
+  - Re0900.hdf5
+  - Re1000.hdf5
+  #
+  - Re1200.hdf5
+  - Re1400.hdf5
+  - Re1300.hdf5
+  - Re1500.hdf5
+  #
+  - Re1700.hdf5
+  - Re1800.hdf5
+  - Re1900.hdf5
+  - Re2000.hdf5
+  #
+  - Re2200.hdf5
+  - Re2300.hdf5
+  - Re2400.hdf5
+
+val: 
+  - Re0600.hdf5
+  - Re1600.hdf5
+
+test: 
+  - Re1100.hdf5
+  - Re2100.hdf5

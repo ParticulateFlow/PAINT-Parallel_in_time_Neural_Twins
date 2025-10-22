@@ -1,0 +1,5 @@
+# https://lightning.ai/docs/pytorch/stable/debug/debugging_intermediate.html#look-out-for-exploding-gradients
+
+gradnorm_logging:
+  _target_: src.callbacks.gradnorm_logging.GradientNormLogger
+  

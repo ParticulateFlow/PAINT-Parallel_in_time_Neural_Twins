@@ -1,0 +1,10 @@
+# https://lightning.ai/docs/pytorch/stable/debug/debugging_intermediate.html#look-out-for-exploding-gradients
+
+autoclip:
+  _target_: src.callbacks.auto_clip_callback.AutoClipCallback
+  grad_clip_enabled: True
+  auto_clip_enabled: True
+  default_clip_value: 10
+  percentile: 0.9
+  hist_len: 1000
+  min_hist_len: 1000

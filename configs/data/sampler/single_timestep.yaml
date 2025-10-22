@@ -1,0 +1,2 @@
+_target_: src.data.samplers.single_timestep_sampler.TimestepSampler
+_partial_: True
